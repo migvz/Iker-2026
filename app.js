@@ -309,11 +309,30 @@ document.getElementById('addToCalendar').addEventListener('click', () => {
         title: eventConfig.name,
         start: eventConfig.calendarDate,
         location: eventConfig.locations[0]?.address || '',
-        description: eventConfig.invitationText
+        description: `Primera Comunión de Iker y Ari`
     };
     
-    // Generate ICS file
-    const icsContent = `BEGIN:VCALENDAR
+    // Detectar si es móvil
+    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    
+    if (isMobile) {
+        // Para móviles: crear enlace de Google Calendar
+        const startDate = eventConfig.calendarDate;
+        // Asumiendo evento de 3 horas
+        const endDate = new Date(new Date(startDate.replace('Z', '')).getTime() + 3 * 60 * 60 * 1000)
+            .toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+        
+        const googleCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE` +
+            `&text=${encodeURIComponent(event.title)}` +
+            `&dates=${startDate}/${endDate}` +
+            `&details=${encodeURIComponent(event.description)}` +
+            `&location=${encodeURIComponent(event.location)}` +
+            `&sf=true&output=xml`;
+        
+        window.open(googleCalUrl, '_blank');
+    } else {
+        // Para escritorio: descargar archivo ICS
+        const icsContent = `BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Invitación Digital//ES
 BEGIN:VEVENT
@@ -325,12 +344,13 @@ DESCRIPTION:${event.description}
 LOCATION:${event.location}
 END:VEVENT
 END:VCALENDAR`;
-    
-    const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-    const link = document.createElement('a');
-    link.href = URL.createObjectURL(blob);
-    link.download = 'evento.ics';
-    link.click();
+        
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'primera-comunion-iker-ari.ics';
+        link.click();
+    }
 });
 
 function formatDateForICS(date) {
