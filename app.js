@@ -124,20 +124,24 @@ function generateMapLinks(lat, lng, name, placeId = null, venueId = null, placeI
     // Google Maps: usar Place ID si está disponible, sino usar coordenadas para navegación
     let mapsUrl;
     if (placeId) {
-        mapsUrl = `https://www.google.com/maps/place/?q=place_id:${placeId}`;
+        // Usar Place ID para navegación directa en Google Maps
+        mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=place_id:${placeId}`;
     } else {
-        // Usar direcciones en lugar de búsqueda para mejor navegación
+        // Usar coordenadas para navegación
         mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
     }
     
     // Waze: formato optimizado para navegación directa
     let wazeUrl;
-    if (venueId) {
-        wazeUrl = `https://waze.com/ul?preview_venue_id=${venueId}&navigate=yes&zoom=17`;
-    } else if (placeIdWaze) {
-        wazeUrl = `https://waze.com/ul?place_id=${placeIdWaze}&navigate=yes&zoom=17`;
+    if (placeIdWaze) {
+        // Usar Place ID de Google Maps en Waze (formato correcto)
+        wazeUrl = `https://ul.waze.com/ul?place=${placeIdWaze}&ll=${lat}%2C${lng}&navigate=yes`;
+    } else if (venueId) {
+        // Usar Venue ID específico de Waze
+        wazeUrl = `https://ul.waze.com/ul?preview_venue_id=${venueId}&navigate=yes`;
     } else {
-        wazeUrl = `https://www.waze.com/ul?ll=${lat},${lng}&navigate=yes&zoom=17`;
+        // Usar solo coordenadas
+        wazeUrl = `https://ul.waze.com/ul?ll=${lat}%2C${lng}&navigate=yes`;
     }
     
     return { mapsUrl, wazeUrl };
