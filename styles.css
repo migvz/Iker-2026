@@ -5,6 +5,10 @@
     box-sizing: border-box;
 }
 
+   .dress-image {
+        width: 100%;
+    }
+
 :root {
     --primary-color: #2C4A6E;
     --secondary-color: #8B9DAF;
@@ -975,6 +979,9 @@ a.btn-primary {
 }
 
 /* Gallery Section */
+.gallery{
+    display: none;
+}
 .gallery-slider {
     max-width: 800px;
     margin: 0 auto;
@@ -1328,6 +1335,7 @@ a.btn-primary {
         height: 400px;
         margin-bottom: 20px;
     }
+ 
     
     section::before,
     section::after {

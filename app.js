@@ -85,7 +85,7 @@ function loadTimeline() {
         
         let locationHTML = '';
         if (location) {
-            const { mapsUrl, wazeUrl } = generateMapLinks(location.lat, location.lng, location.name, location.placeId, location.venueId, location.placeIdWaze);
+            const { mapsUrl, wazeUrl } = generateMapLinks(location.lat, location.lng, location.name, location.placeId, location.venueId);
             locationHTML = `
                 <div class="timeline-venue">${location.name}</div>
                 <p class="timeline-address">${location.address}</p>
@@ -120,12 +120,11 @@ function loadTimeline() {
 }
 
 // Generate Maps and Waze links
-function generateMapLinks(lat, lng, name, placeId = null, venueId = null, placeIdWaze = null) {
+function generateMapLinks(lat, lng, name, placeId = null, venueId = null) {
     // Google Maps: usar Place ID si está disponible, sino usar coordenadas para navegación
     let mapsUrl;
     if (placeId) {
         // Usar Place ID para navegación directa en Google Maps
-        //https://www.google.com/maps/dir/?api=1&destination=Nombre%20Del%20Lugar&destination_place_id=TU_PLACE_ID
         mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(name)}&destination_place_id=${placeId}`;
     } else {
         // Usar coordenadas para navegación
@@ -134,15 +133,17 @@ function generateMapLinks(lat, lng, name, placeId = null, venueId = null, placeI
     
     // Waze: formato optimizado para navegación directa
     let wazeUrl;
-    if (placeIdWaze) {
-        // Usar Place ID de Google Maps en Waze (formato correcto)
-        wazeUrl = `https://ul.waze.com/ul?place=${placeIdWaze}&ll=${lat}%2C${lng}&navigate=yes`;
-    } else if (venueId) {
+ if (venueId) {
         // Usar Venue ID específico de Waze
-        wazeUrl = `https://ul.waze.com/ul?preview_venue_id=${venueId}&navigate=yes`;
-    } else {
+        wazeUrl = `https://ul.waze.com/ul?preview_venue_id=${venueId}`;
+    }
+    else if (placeId) {
+        // Usar Place ID para Waze (si es compatible)
+        wazeUrl = `https://ul.waze.com/ul?place=${placeId}&ll=${lat}%2C${lng}&desc=${encodeURIComponent(name)}`;
+    } 
+    else {
         // Usar solo coordenadas
-        wazeUrl = `https://ul.waze.com/ul?ll=${lat}%2C${lng}&navigate=yes`;
+        wazeUrl = `https://ul.waze.com/ul?ll=${lat}%2C${lng}`;
     }
     
     return { mapsUrl, wazeUrl };
@@ -155,7 +156,7 @@ function loadHotels() {
     hotelsGrid.innerHTML = '';
     
     eventConfig.hotels.forEach(hotel => {
-        const { mapsUrl, wazeUrl } = generateMapLinks(hotel.lat, hotel.lng, hotel.name, hotel.placeId, hotel.venueId, hotel.placeIdWaze);
+        const { mapsUrl, wazeUrl } = generateMapLinks(hotel.lat, hotel.lng, hotel.name, hotel.placeId, hotel.venueId);
         
         const hotelCard = document.createElement('div');
         hotelCard.className = 'hotel-card';
@@ -260,8 +261,8 @@ function showImage(index) {
         currentImageIndex = index;
     }
     
-    images[currentImageIndex].classList.add('active');
-    updateGalleryCounter();
+//    images[currentImageIndex].classList.add('active');
+  //  updateGalleryCounter();
 }
 
 // Event listeners for gallery

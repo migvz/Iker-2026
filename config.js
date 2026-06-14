@@ -24,13 +24,13 @@ export const config = {
         
         // Información familiar
         family: {
-            parentsTitle: "Nuestros Papás",
+            parentsTitle: "Nuestros Padres",
             parent1: "Iliana Paredes Aguirre",
             parent2: "Adrián Milla González",
             godparentsTitle: "Nuestros Padrinos",
-            godparent1: "Eldher Guillén Salamanca",
+            godparent3: "Eldher Guillén Salamanca",
             godparent2: "David García Azotla",
-            godparent3: "Ariana Paredes Torres"
+            godparent1: "Ariana Paredes Torres"
         },
         
         // Itinerario del evento
@@ -55,11 +55,11 @@ export const config = {
         locations: [
             {
                 name: "Parroquia de San Pedro Cholula",
-                address: "Av. 5 de Mayo & Avenida 4 Poniente, Av. 5 de Mayo, Centro, 72760 San Pedro Cholula, Pue.",
+                address: "Av. 5 de Mayo & Avenida 4 Poniente, Centro, 72760 San Pedro Cholula, Pue.",
                 time: "12:00 PM",
                 lat: "19.0635385",
                 lng: "-98.3088079",
-                placeId: "ChIJnUc8fQobLYQRqSmOdq0cBMo",
+                placeId: "ChIJB_xrAifGz4URA-X7E-J-d4c",
                 venueId:"171507903.1715013490.747854",
                 image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7OwoAs2MGweXHpIUXLMxgBDNT8_q3rxKMtWsy-YWNx8Cqh0GT8JIpCQBC-O19NTQgeoYnknh-Ry1JGqfDlMcOGiuquWuVHIhlWT4aXnff5T7BQ7IDaPG4OpWcwLNRQKr66WU=w408-h306-k-no" 
             },
@@ -69,7 +69,7 @@ export const config = {
                 time: "2:00 PM",
                 lat: "19.0618325",
                 lng: "-98.292225",
-                placeId: "GbppcQt6hejdyJ3y9",
+                placeId: "ChIJyejToAXHz4URXjRE-UFNHeI",
                 placeIdWaze:"ChIJyejToAXHz4URXjRE-UFNHeI",
                 image: ""
             }
@@ -82,7 +82,7 @@ export const config = {
                 address: "Av. 5 de Mayo 1618, Centro, 72810 San Andrés Cholula, Pue.",
                 lat: "19.0589029",
                 lng: "-98.2980536",
-                placeId: "",
+                placeId: "ChIJW7Tt5eXHz4URHlQj2BIBhrw",
                 phone: "",
                 website: "https://www.hotelregente.com.mx",
                 image: ""
@@ -92,7 +92,7 @@ export const config = {
                 address: "Av. 5 de Mayo 1400, San Juan Aquiahuac, 72810 San Andrés Cholula, Pue.",
                 lat: "19.0584895",
                 lng: "-98.2990561",
-                placeId: "",
+                placeId: "ChIJnTrqxjHGz4URYfR7oNEIzAQ",
                 phone: "",
                 website: "https://www.hotelposadasenorial.com",
                 image: ""
@@ -102,7 +102,7 @@ export const config = {
                 address: "Prolongacion de la, C. 4 Nte. 204, Hacienda Santa Teresa, 72813 San Andrés Cholula, Pue.",
                 lat: "19.0589026",
                 lng: "-98.3057785",
-                placeId: "",
+                placeId: "ChIJn_PvMAjHz4URUPmhTMjqdfE",
                 phone: "",
                 website: "https://www.haciendasantateresa.com.mx",
                 image: ""
@@ -112,7 +112,7 @@ export const config = {
                 address: "Anillo Perif. Ecológico, Santiago Momoxpan, Alvaro Obregón, 72774 San Francisco Ocotlán, Pue.",
                 lat: "19.072531",
                 lng: "-98.2802952",
-                placeId: "",
+                placeId: "ChIJrWEgMerHz4URIir1PnQogTE",
                 phone: "",
                 website: "https://www.fiestamericanatravelty.com/fiesta-inn/hoteles/fiesta-inn-express-puebla-explanada",
                 image: ""
@@ -128,7 +128,7 @@ export const config = {
         
         // Mesas de regalos
         gifts: {
-            message: "Su presencia es el mejor regalo que podemos recibir. Sin embargo, si desean hacernos un obsequio adicional, les agradecemos de antemano por su generosidad. ¡Gracias por ser parte de este día tan especial!",
+            message: "",
             registries: [
                 {
                     name: "",
@@ -155,7 +155,7 @@ export const config = {
         
         // Footer
         footer: {
-            message: "Con cariño",
+            message: "Gracias por celebrar con nosotros.",
             name: "Familia Milla Paredes"
         }
     }
