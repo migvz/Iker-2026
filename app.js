@@ -85,7 +85,7 @@ function loadTimeline() {
         
         let locationHTML = '';
         if (location) {
-            const { mapsUrl, wazeUrl } = generateMapLinks(location.lat, location.lng, location.name, location.placeId);
+            const { mapsUrl, wazeUrl } = generateMapLinks(location.lat, location.lng, location.name, location.placeId, location.venueId, location.placeIdWaze);
             locationHTML = `
                 <div class="timeline-venue">${location.name}</div>
                 <p class="timeline-address">${location.address}</p>
@@ -120,7 +120,7 @@ function loadTimeline() {
 }
 
 // Generate Maps and Waze links
-function generateMapLinks(lat, lng, name, placeId = null) {
+function generateMapLinks(lat, lng, name, placeId = null, venueId = null, placeIdWaze = null) {
     // Google Maps: usar Place ID si está disponible, sino usar coordenadas para navegación
     let mapsUrl;
     if (placeId) {
@@ -131,7 +131,14 @@ function generateMapLinks(lat, lng, name, placeId = null) {
     }
     
     // Waze: formato optimizado para navegación directa
-    const wazeUrl = `https://www.waze.com/ul?ll=${lat},${lng}&navigate=yes&zoom=17`;
+    let wazeUrl;
+    if (venueId) {
+        wazeUrl = `https://waze.com/ul?preview_venue_id=${venueId}&navigate=yes&zoom=17`;
+    } else if (placeIdWaze) {
+        wazeUrl = `https://waze.com/ul?place_id=${placeIdWaze}&navigate=yes&zoom=17`;
+    } else {
+        wazeUrl = `https://www.waze.com/ul?ll=${lat},${lng}&navigate=yes&zoom=17`;
+    }
     
     return { mapsUrl, wazeUrl };
 }
@@ -143,7 +150,7 @@ function loadHotels() {
     hotelsGrid.innerHTML = '';
     
     eventConfig.hotels.forEach(hotel => {
-        const { mapsUrl, wazeUrl } = generateMapLinks(hotel.lat, hotel.lng, hotel.name, hotel.placeId);
+        const { mapsUrl, wazeUrl } = generateMapLinks(hotel.lat, hotel.lng, hotel.name, hotel.placeId, hotel.venueId, hotel.placeIdWaze);
         
         const hotelCard = document.createElement('div');
         hotelCard.className = 'hotel-card';

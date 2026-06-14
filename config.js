@@ -60,6 +60,7 @@ export const config = {
                 lat: "19.0635385",
                 lng: "-98.3088079",
                 placeId: "ChIJnUc8fQobLYQRqSmOdq0cBMo",
+                venueId:"171507903.1715013490.747854",
                 image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7OwoAs2MGweXHpIUXLMxgBDNT8_q3rxKMtWsy-YWNx8Cqh0GT8JIpCQBC-O19NTQgeoYnknh-Ry1JGqfDlMcOGiuquWuVHIhlWT4aXnff5T7BQ7IDaPG4OpWcwLNRQKr66WU=w408-h306-k-no" 
             },
             {
@@ -68,7 +69,8 @@ export const config = {
                 time: "2:00 PM",
                 lat: "19.0618325",
                 lng: "-98.292225",
-                placeId: "",
+                placeId: "GbppcQt6hejdyJ3y9",
+                placeIdWaze:"ChIJyejToAXHz4URXjRE-UFNHeI",
                 image: ""
             }
         ],
