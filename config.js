@@ -59,6 +59,7 @@ export const config = {
                 time: "12:00 PM",
                 lat: "19.0635385",
                 lng: "-98.3088079",
+                placeId: "ChIJnUc8fQobLYQRqSmOdq0cBMo",
                 image: "https://lh3.googleusercontent.com/gps-cs-s/APNQkAE7OwoAs2MGweXHpIUXLMxgBDNT8_q3rxKMtWsy-YWNx8Cqh0GT8JIpCQBC-O19NTQgeoYnknh-Ry1JGqfDlMcOGiuquWuVHIhlWT4aXnff5T7BQ7IDaPG4OpWcwLNRQKr66WU=w408-h306-k-no" 
             },
             {
@@ -67,6 +68,7 @@ export const config = {
                 time: "2:00 PM",
                 lat: "19.0618325",
                 lng: "-98.292225",
+                placeId: "",
                 image: ""
             }
         ],
@@ -78,6 +80,7 @@ export const config = {
                 address: "Av. 5 de Mayo 1618, Centro, 72810 San Andrés Cholula, Pue.",
                 lat: "19.0589029",
                 lng: "-98.2980536",
+                placeId: "",
                 phone: "",
                 website: "https://www.hotelregente.com.mx",
                 image: ""
@@ -87,6 +90,7 @@ export const config = {
                 address: "Av. 5 de Mayo 1400, San Juan Aquiahuac, 72810 San Andrés Cholula, Pue.",
                 lat: "19.0584895",
                 lng: "-98.2990561",
+                placeId: "",
                 phone: "",
                 website: "https://www.hotelposadasenorial.com",
                 image: ""
@@ -96,6 +100,7 @@ export const config = {
                 address: "Prolongacion de la, C. 4 Nte. 204, Hacienda Santa Teresa, 72813 San Andrés Cholula, Pue.",
                 lat: "19.0589026",
                 lng: "-98.3057785",
+                placeId: "",
                 phone: "",
                 website: "https://www.haciendasantateresa.com.mx",
                 image: ""
@@ -105,6 +110,7 @@ export const config = {
                 address: "Anillo Perif. Ecológico, Santiago Momoxpan, Alvaro Obregón, 72774 San Francisco Ocotlán, Pue.",
                 lat: "19.072531",
                 lng: "-98.2802952",
+                placeId: "",
                 phone: "",
                 website: "https://www.fiestamericanatravelty.com/fiesta-inn/hoteles/fiesta-inn-express-puebla-explanada",
                 image: ""
