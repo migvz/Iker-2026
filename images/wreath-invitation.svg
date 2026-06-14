@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <!-- Gradients for flowers -->
+    <linearGradient id="flowerBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A8C8E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7BA5D6;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for bow -->
+    <linearGradient id="bowBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B8D9F5;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8AB8E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6FA3D8;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for leaves -->
+    <linearGradient id="leafGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8BA67F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6B8E5F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Left branch -->
+  <path d="M 100 400 Q 120 350, 140 300 Q 145 250, 150 200 Q 152 150, 155 100" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Right branch -->
+  <path d="M 700 400 Q 680 350, 660 300 Q 655 250, 650 200 Q 648 150, 645 100" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Bottom left curve -->
+  <path d="M 100 400 Q 150 450, 200 480 Q 250 500, 300 510" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Bottom right curve -->
+  <path d="M 700 400 Q 650 450, 600 480 Q 550 500, 500 510" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Top left curve -->
+  <path d="M 155 100 Q 200 90, 250 85 Q 300 82, 350 82" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Top right curve -->
+  <path d="M 645 100 Q 600 90, 550 85 Q 500 82, 450 82" 
+        stroke="#8BA67F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Leaves - Left side top -->
+  <ellipse cx="125" cy="250" rx="8" ry="15" fill="url(#leafGreen)" transform="rotate(-30 125 250)"/>
+  <ellipse cx="135" cy="220" rx="7" ry="13" fill="url(#leafGreen)" transform="rotate(20 135 220)"/>
+  <ellipse cx="145" cy="180" rx="8" ry="14" fill="url(#leafGreen)" transform="rotate(-25 145 180)"/>
+  <ellipse cx="148" cy="150" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(15 148 150)"/>
+  <ellipse cx="152" cy="120" rx="8" ry="13" fill="url(#leafGreen)" transform="rotate(-20 152 120)"/>
+  
+  <!-- Leaves - Left side bottom -->
+  <ellipse cx="115" cy="350" rx="8" ry="14" fill="url(#leafGreen)" transform="rotate(-35 115 350)"/>
+  <ellipse cx="130" cy="420" rx="7" ry="13" fill="url(#leafGreen)" transform="rotate(25 130 420)"/>
+  <ellipse cx="160" cy="460" rx="8" ry="15" fill="url(#leafGreen)" transform="rotate(-30 160 460)"/>
+  <ellipse cx="200" cy="490" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(20 200 490)"/>
+  
+  <!-- Leaves - Right side top -->
+  <ellipse cx="675" cy="250" rx="8" ry="15" fill="url(#leafGreen)" transform="rotate(30 675 250)"/>
+  <ellipse cx="665" cy="220" rx="7" ry="13" fill="url(#leafGreen)" transform="rotate(-20 665 220)"/>
+  <ellipse cx="655" cy="180" rx="8" ry="14" fill="url(#leafGreen)" transform="rotate(25 655 180)"/>
+  <ellipse cx="652" cy="150" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(-15 652 150)"/>
+  <ellipse cx="648" cy="120" rx="8" ry="13" fill="url(#leafGreen)" transform="rotate(20 648 120)"/>
+  
+  <!-- Leaves - Right side bottom -->
+  <ellipse cx="685" cy="350" rx="8" ry="14" fill="url(#leafGreen)" transform="rotate(35 685 350)"/>
+  <ellipse cx="670" cy="420" rx="7" ry="13" fill="url(#leafGreen)" transform="rotate(-25 670 420)"/>
+  <ellipse cx="640" cy="460" rx="8" ry="15" fill="url(#leafGreen)" transform="rotate(30 640 460)"/>
+  <ellipse cx="600" cy="490" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(-20 600 490)"/>
+  
+  <!-- Leaves - Top -->
+  <ellipse cx="200" cy="92" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(10 200 92)"/>
+  <ellipse cx="250" cy="88" rx="8" ry="13" fill="url(#leafGreen)" transform="rotate(-15 250 88)"/>
+  <ellipse cx="300" cy="85" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(12 300 85)"/>
+  <ellipse cx="500" cy="85" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(-12 500 85)"/>
+  <ellipse cx="550" cy="88" rx="8" ry="13" fill="url(#leafGreen)" transform="rotate(15 550 88)"/>
+  <ellipse cx="600" cy="92" rx="7" ry="12" fill="url(#leafGreen)" transform="rotate(-10 600 92)"/>
+  
+  <!-- Flowers - Left side -->
+  <g id="flower1">
+    <circle cx="120" cy="180" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="115" cy="175" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="125" cy="175" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="115" cy="185" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="125" cy="185" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="120" cy="180" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower2">
+    <circle cx="105" cy="300" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="100" cy="295" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="110" cy="295" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="100" cy="305" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="110" cy="305" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="105" cy="300" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower3">
+    <circle cx="140" cy="450" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="135" cy="445" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="145" cy="445" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="135" cy="455" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="145" cy="455" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="140" cy="450" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <!-- Flowers - Right side -->
+  <g id="flower4">
+    <circle cx="680" cy="180" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="675" cy="175" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="685" cy="175" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="675" cy="185" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="685" cy="185" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="680" cy="180" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower5">
+    <circle cx="695" cy="300" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="690" cy="295" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="700" cy="295" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="690" cy="305" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="700" cy="305" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="695" cy="300" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower6">
+    <circle cx="660" cy="450" r="12" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="655" cy="445" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="665" cy="445" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="655" cy="455" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="665" cy="455" r="8" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="660" cy="450" r="5" fill="#E8F2FA"/>
+  </g>
+  
+  <!-- Flowers - Top -->
+  <g id="flower7">
+    <circle cx="220" cy="100" r="11" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="215" cy="95" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="225" cy="95" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="215" cy="105" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="225" cy="105" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="220" cy="100" r="4" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower8">
+    <circle cx="580" cy="100" r="11" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="575" cy="95" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="585" cy="95" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="575" cy="105" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="585" cy="105" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="580" cy="100" r="4" fill="#E8F2FA"/>
+  </g>
+  
+  <!-- Bottom flowers -->
+  <g id="flower9">
+    <circle cx="260" cy="500" r="11" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="255" cy="495" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="265" cy="495" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="255" cy="505" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="265" cy="505" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="260" cy="500" r="4" fill="#E8F2FA"/>
+  </g>
+  
+  <g id="flower10">
+    <circle cx="540" cy="500" r="11" fill="url(#flowerBlue)" opacity="0.9"/>
+    <circle cx="535" cy="495" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="545" cy="495" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="535" cy="505" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="545" cy="505" r="7" fill="url(#flowerBlue)" opacity="0.95"/>
+    <circle cx="540" cy="500" r="4" fill="#E8F2FA"/>
+  </g>
+  
+  <!-- Bow at bottom -->
+  <!-- Left ribbon -->
+  <path d="M 400 520 Q 320 530, 280 580 Q 270 600, 260 620 Q 290 610, 320 600 Q 360 585, 390 575 Z" 
+        fill="url(#bowBlue)" opacity="0.85" stroke="#6FA3D8" stroke-width="1"/>
+  <path d="M 280 580 Q 275 595, 270 610 Q 280 605, 290 602" 
+        fill="url(#bowBlue)" opacity="0.75" stroke="#6FA3D8" stroke-width="0.5"/>
+  
+  <!-- Right ribbon -->
+  <path d="M 400 520 Q 480 530, 520 580 Q 530 600, 540 620 Q 510 610, 480 600 Q 440 585, 410 575 Z" 
+        fill="url(#bowBlue)" opacity="0.85" stroke="#6FA3D8" stroke-width="1"/>
+  <path d="M 520 580 Q 525 595, 530 610 Q 520 605, 510 602" 
+        fill="url(#bowBlue)" opacity="0.75" stroke="#6FA3D8" stroke-width="0.5"/>
+  
+  <!-- Center knot -->
+  <ellipse cx="400" cy="530" rx="35" ry="25" fill="url(#bowBlue)" opacity="0.9" stroke="#6FA3D8" stroke-width="1.5"/>
+  <ellipse cx="400" cy="530" rx="25" ry="18" fill="#B8D9F5" opacity="0.6"/>
+  
+  <!-- Bow loops -->
+  <!-- Left loop -->
+  <ellipse cx="360" cy="540" rx="40" ry="35" fill="url(#bowBlue)" opacity="0.75" stroke="#6FA3D8" stroke-width="1.5" transform="rotate(-20 360 540)"/>
+  <ellipse cx="360" cy="540" rx="30" ry="25" fill="#D0E8F8" opacity="0.4" transform="rotate(-20 360 540)"/>
+  
+  <!-- Right loop -->
+  <ellipse cx="440" cy="540" rx="40" ry="35" fill="url(#bowBlue)" opacity="0.75" stroke="#6FA3D8" stroke-width="1.5" transform="rotate(20 440 540)"/>
+  <ellipse cx="440" cy="540" rx="30" ry="25" fill="#D0E8F8" opacity="0.4" transform="rotate(20 440 540)"/>
+  
+  <!-- Text -->
+  <text x="400" y="180" font-family="cursive, serif" font-size="48" fill="#4A4A4A" text-anchor="middle" font-weight="400" font-style="italic">
+    Gracias por
+  </text>
+  
+  <text x="400" y="230" font-family="cursive, serif" font-size="42" fill="#4A4A4A" text-anchor="middle" font-weight="400" font-style="italic">
+    celebrar con nosotros
+  </text>
+  
+  <text x="400" y="330" font-family="cursive, serif" font-size="90" fill="#2A2A2A" text-anchor="middle" font-weight="600" font-style="italic">
+    Iker &amp; Ari
+  </text>
+  
+  <text x="400" y="400" font-family="sans-serif" font-size="38" fill="#5A5A5A" text-anchor="middle" font-weight="400">
+    25-07-2026
+  </text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Floral Wreath Circle -->
+  <defs>
+    <!-- Flower petals -->
+    <g id="flower">
+      <circle cx="0" cy="0" r="4" fill="#8AB8E6"/>
+      <circle cx="3" cy="0" r="3" fill="#9DC3E6"/>
+      <circle cx="-3" cy="0" r="3" fill="#9DC3E6"/>
+      <circle cx="0" cy="3" r="3" fill="#9DC3E6"/>
+      <circle cx="0" cy="-3" r="3" fill="#9DC3E6"/>
+      <circle cx="0" cy="0" r="2" fill="#E8F4F8"/>
+    </g>
+    
+    <!-- Leaf -->
+    <ellipse id="leaf" cx="0" cy="0" rx="3" ry="6" fill="#A8BCA1"/>
+  </defs>
+  
+  <!-- Top flowers -->
+  <use href="#flower" x="200" y="50"/>
+  <use href="#leaf" x="210" y="55" transform="rotate(30 210 55)"/>
+  <use href="#leaf" x="190" y="55" transform="rotate(-30 190 55)"/>
+  
+  <use href="#flower" x="170" y="60"/>
+  <use href="#leaf" x="165" y="65" transform="rotate(-20 165 65)"/>
+  
+  <use href="#flower" x="230" y="60"/>
+  <use href="#leaf" x="235" y="65" transform="rotate(20 235 65)"/>
+  
+  <!-- Right side -->
+  <use href="#flower" x="320" y="120"/>
+  <use href="#leaf" x="325" y="115" transform="rotate(45 325 115)"/>
+  
+  <use href="#flower" x="340" y="160"/>
+  <use href="#leaf" x="342" y="155" transform="rotate(60 342 155)"/>
+  
+  <use href="#flower" x="350" y="200"/>
+  <use href="#leaf" x="350" y="210" transform="rotate(90 350 210)"/>
+  
+  <!-- Bottom right -->
+  <use href="#flower" x="340" y="240"/>
+  <use href="#leaf" x="342" y="245" transform="rotate(120 342 245)"/>
+  
+  <use href="#flower" x="320" y="280"/>
+  <use href="#leaf" x="325" y="285" transform="rotate(135 325 285)"/>
+  
+  <!-- Bottom -->
+  <use href="#flower" x="280" y="320"/>
+  <use href="#leaf" x="285" y="325" transform="rotate(150 285 325)"/>
+  
+  <use href="#flower" x="230" y="340"/>
+  <use href="#leaf" x="235" y="345" transform="rotate(160 235 345)"/>
+  
+  <use href="#flower" x="200" y="350"/>
+  <use href="#leaf" x="210" y="345" transform="rotate(150 210 345)"/>
+  <use href="#leaf" x="190" y="345" transform="rotate(-150 190 345)"/>
+  
+  <!-- Bottom left -->
+  <use href="#flower" x="170" y="340"/>
+  <use href="#leaf" x="165" y="345" transform="rotate(-160 165 345)"/>
+  
+  <use href="#flower" x="120" y="320"/>
+  <use href="#leaf" x="115" y="325" transform="rotate(-150 115 325)"/>
+  
+  <!-- Left side -->
+  <use href="#flower" x="80" y="280"/>
+  <use href="#leaf" x="75" y="285" transform="rotate(-135 75 285)"/>
+  
+  <use href="#flower" x="60" y="240"/>
+  <use href="#leaf" x="58" y="245" transform="rotate(-120 58 245)"/>
+  
+  <use href="#flower" x="50" y="200"/>
+  <use href="#leaf" x="50" y="190" transform="rotate(-90 50 190)"/>
+  
+  <!-- Top left -->
+  <use href="#flower" x="60" y="160"/>
+  <use href="#leaf" x="58" y="155" transform="rotate(-60 58 155)"/>
+  
+  <use href="#flower" x="80" y="120"/>
+  <use href="#leaf" x="75" y="115" transform="rotate(-45 75 115)"/>
+  
+  <use href="#flower" x="120" y="80"/>
+  <use href="#leaf" x="115" y="75" transform="rotate(-30 115 75)"/>
+  
+  <use href="#flower" x="140" y="70"/>
+  <use href="#leaf" x="135" y="72" transform="rotate(-25 135 72)"/>
+  
+  <use href="#flower" x="260" y="70"/>
+  <use href="#leaf" x="265" y="72" transform="rotate(25 265 72)"/>
+  
+  <!-- Additional decorative flowers -->
+  <use href="#flower" x="250" y="340"/>
+  <use href="#flower" x="150" y="340"/>
+  <use href="#flower" x="335" y="220"/>
+  <use href="#flower" x="65" y="220"/>
+  <use href="#flower" x="100" y="100"/>
+  <use href="#flower" x="300" y="100"/>
+</svg>

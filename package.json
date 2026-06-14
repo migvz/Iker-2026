@@ -1,0 +1,21 @@
+{
+  "name": "invitacion-digital-iker-2026",
+  "version": "1.0.0",
+  "description": "Invitación digital con confirmación de asistencia y múltiples ubicaciones",
+  "main": "app.js",
+  "scripts": {
+    "deploy": "firebase deploy",
+    "serve": "firebase serve"
+  },
+  "keywords": [
+    "invitacion",
+    "digital",
+    "firebase",
+    "rsvp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}

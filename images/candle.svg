@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 180" width="100" height="180">
+  <!-- Vela con cruz -->
+  <defs>
+    <linearGradient id="candleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F5F0E1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFF9E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F0E1;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="flameGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFF4D6;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#FFE6A0;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#FFBB33;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#FF9900;stop-opacity:0.7" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Cuerpo de la vela -->
+  <rect x="30" y="50" width="40" height="120" rx="3" fill="url(#candleGradient)" stroke="#E8D5C4" stroke-width="1"/>
+  
+  <!-- Sombra lateral -->
+  <rect x="30" y="50" width="5" height="120" fill="#E8D5C4" opacity="0.3"/>
+  <rect x="65" y="50" width="5" height="120" fill="#FFF" opacity="0.4"/>
+  
+  <!-- Cruz dorada en la vela -->
+  <rect x="46" y="80" width="8" height="30" rx="1" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+  <rect x="42" y="92" width="16" height="6" rx="1" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+  
+  <!-- Mecha -->
+  <line x1="50" y1="50" x2="50" y2="30" stroke="#8B7355" stroke-width="2"/>
+  
+  <!-- Llama -->
+  <ellipse cx="50" cy="20" rx="12" ry="18" fill="url(#flameGradient)"/>
+  <ellipse cx="50" cy="22" rx="8" ry="12" fill="#FFF4D6" opacity="0.7"/>
+  
+  <!-- Resplandor de la llama -->
+  <ellipse cx="50" cy="20" rx="18" ry="24" fill="#FFE6A0" opacity="0.2"/>
+  
+  <!-- Cera derretida -->
+  <path d="M 45 50 Q 42 55 45 58" fill="#FFF9E6" opacity="0.6"/>
+  <path d="M 55 50 Q 58 53 55 56" fill="#FFF9E6" opacity="0.6"/>
+</svg>

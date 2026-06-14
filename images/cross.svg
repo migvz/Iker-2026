@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 150" width="100" height="150">
+  <!-- Cruz decorativa -->
+  <defs>
+    <linearGradient id="crossGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4E4C1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#E8D5C4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4C4A8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sombra -->
+  <rect x="44" y="22" width="14" height="120" rx="2" fill="#000" opacity="0.05" transform="translate(2, 2)"/>
+  <rect x="24" y="42" width="54" height="14" rx="2" fill="#000" opacity="0.05" transform="translate(2, 2)"/>
+  
+  <!-- Cruz vertical -->
+  <rect x="42" y="20" width="16" height="120" rx="2" fill="url(#crossGradient)" stroke="#D4C4A8" stroke-width="1"/>
+  
+  <!-- Cruz horizontal -->
+  <rect x="22" y="40" width="56" height="16" rx="2" fill="url(#crossGradient)" stroke="#D4C4A8" stroke-width="1"/>
+  
+  <!-- Detalles de brillo -->
+  <rect x="44" y="22" width="3" height="116" fill="#FFF" opacity="0.3"/>
+  <rect x="24" y="42" width="52" height="3" fill="#FFF" opacity="0.3"/>
+  
+  <!-- Detalles decorativos en las puntas -->
+  <circle cx="50" cy="20" r="4" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="22" cy="48" r="4" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="78" cy="48" r="4" fill="#D4AF37" opacity="0.4"/>
+</svg>

@@ -1,0 +1,216 @@
+// EJEMPLO DE CONFIGURACIÓN COMPLETA
+// Este archivo muestra un ejemplo completo de cómo configurar todos los datos
+
+export const config = {
+    firebase: {
+        apiKey: "AIzaSyC1234567890abcdefghijklmnop",
+        authDomain: "invitacion-iker-2026.firebaseapp.com",
+        projectId: "invitacion-iker-2026",
+        storageBucket: "invitacion-iker-2026.appspot.com",
+        messagingSenderId: "123456789012",
+        appId: "1:123456789012:web:abcdef123456",
+        measurementId: "G-ABC123DEF4"
+    },
+    
+    event: {
+        // Información básica del evento
+        name: "XV Años de María",
+        date: "15 de Agosto, 2026",
+        calendarDate: "20260815T170000Z", // 5:00 PM en formato ISO
+        heroImage: "https://images.unsplash.com/photo-1519741497674-611481863552", // Imagen de portada
+        
+        // Textos de invitación
+        invitationText: "¡Los esperamos para celebrar juntos este día tan especial!",
+        defaultGuestName: "Estimado Invitado",
+        defaultPasses: 2, // Número de pases por defecto
+        
+        // Información familiar
+        family: {
+            parentsTitle: "Mis Padres",
+            parent1: "María González Pérez",
+            parent2: "Juan Carlos Rodríguez López",
+            godparentsTitle: "Mis Padrinos",
+            godparent1: "Ana Martínez Silva",
+            godparent2: "Carlos López García"
+        },
+        
+        // Itinerario del evento
+        timeline: [
+            {
+                icon: "⛪",
+                time: "5:00 PM",
+                title: "Ceremonia Religiosa",
+                description: "Misa de Acción de Gracias"
+            },
+            {
+                icon: "🎉",
+                time: "6:30 PM",
+                title: "Recepción",
+                description: "Cóctel de bienvenida"
+            },
+            {
+                icon: "📸",
+                time: "7:30 PM",
+                title: "Sesión de Fotos",
+                description: "Fotos con la quinceañera"
+            },
+            {
+                icon: "🍽️",
+                time: "8:00 PM",
+                title: "Cena",
+                description: "Cena de gala"
+            },
+            {
+                icon: "🎂",
+                time: "9:00 PM",
+                title: "Vals y Pastel",
+                description: "Vals tradicional y partida del pastel"
+            },
+            {
+                icon: "💃",
+                time: "10:00 PM",
+                title: "Baile",
+                description: "¡A bailar toda la noche!"
+            }
+        ],
+        
+        // Ubicaciones del evento
+        // Coordenadas de ejemplo para Ciudad de México
+        locations: [
+            {
+                name: "Parroquia de San José",
+                address: "Av. Insurgentes Sur 1234, Col. Del Valle, CDMX",
+                time: "5:00 PM",
+                lat: "19.3687",
+                lng: "-99.1709",
+                image: "https://images.unsplash.com/photo-1519741497674-611481863552"
+            },
+            {
+                name: "Salón Jardín Los Pinos",
+                address: "Periférico Sur 5678, Col. Jardines del Pedregal, CDMX",
+                time: "6:30 PM",
+                lat: "19.3194",
+                lng: "-99.2064",
+                image: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3"
+            }
+        ],
+        
+        // Sugerencias de hoteles
+        hotels: [
+            {
+                name: "Hotel Fiesta Inn Insurgentes Sur",
+                address: "Av. Insurgentes Sur 1971, Col. Guadalupe Inn, CDMX",
+                lat: "19.3544",
+                lng: "-99.1795",
+                phone: "+52 55 5661 8333",
+                website: "https://www.fiestamericana.com",
+                image: "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+            },
+            {
+                name: "City Express Plus Insurgentes Sur",
+                address: "Av. Insurgentes Sur 1685, Col. San José Insurgentes, CDMX",
+                lat: "19.3621",
+                lng: "-99.1744",
+                phone: "+52 55 5663 0066",
+                website: "https://www.cityexpress.com",
+                image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+            },
+            {
+                name: "Hampton Inn by Hilton San Jerónimo",
+                address: "Anillo Periférico Sur 4690, CDMX",
+                lat: "19.3399",
+                lng: "-99.2197",
+                phone: "+52 55 5652 0000",
+                website: "https://www.hilton.com",
+                image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+            }
+        ],
+        
+        // Código de vestimenta
+        dressCode: {
+            men: "Traje Formal / Smoking",
+            women: "Vestido de Gala",
+            colors: [
+                "#E8D5C4", // Beige claro
+                "#D4AF37", // Dorado
+                "#8B7355", // Café claro
+                "#2C3E50", // Azul oscuro
+                "#C0A080"  // Beige oscuro
+            ]
+        },
+        
+        // Mesas de regalos
+        gifts: {
+            message: "Tu presencia es el mejor regalo que puedo recibir. Sin embargo, si deseas hacerme un obsequio adicional, te agradezco de antemano por tu generosidad. ¡Gracias por ser parte de este día tan especial!",
+            registries: [
+                {
+                    name: "Liverpool",
+                    description: "Mesa de regalos - Evento #123456",
+                    url: "https://www.liverpool.com.mx/tienda/mesa-de-regalos",
+                    logo: "https://assetspwa.liverpool.com.mx/assets/images/logos/liverpool-logo.svg"
+                },
+                {
+                    name: "Amazon",
+                    description: "Lista de deseos",
+                    url: "https://www.amazon.com.mx/wedding/registry",
+                    logo: "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+                }
+            ]
+        },
+        
+        // Galería de fotos (opcional)
+        gallery: [
+            "https://images.unsplash.com/photo-1522413452208-996ff3f3e740",
+            "https://images.unsplash.com/photo-1519741497674-611481863552",
+            "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3",
+            "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3"
+        ],
+        
+        // Footer
+        footer: {
+            message: "Con todo mi cariño",
+            name: "María"
+        }
+    }
+};
+
+/* 
+NOTAS IMPORTANTES:
+
+1. COORDENADAS GPS:
+   - Formato: "19.4326" (string, con comillas)
+   - Latitud primero, luego longitud
+   - Usa Google Maps para obtenerlas: clic derecho en el mapa > copiar coordenadas
+
+2. FECHA DEL CALENDARIO:
+   - Formato ISO 8601: YYYYMMDDTHHmmssZ
+   - Ejemplo: "20260815T170000Z" = 15 de agosto de 2026, 5:00 PM UTC
+   - Ajusta la hora según tu zona horaria
+
+3. IMÁGENES:
+   - Usa URLs absolutas (https://)
+   - Recomendado: Firebase Storage o servicios como Cloudinary
+   - Las imágenes de Unsplash son solo ejemplos
+
+4. MESAS DE REGALOS:
+   - Asegúrate de poner las URLs correctas de tus mesas de regalos
+   - Los logos deben ser URLs de imágenes
+
+5. GOOGLE MAPS Y WAZE:
+   - Los links se generan automáticamente con las coordenadas
+   - Verifica que las coordenadas sean correctas para navegación precisa
+
+6. COLORES:
+   - Formato hexadecimal: "#RRGGBB"
+   - Los colores se muestran en la sección de código de vestimenta
+
+7. PERSONALIZACIÓN:
+   - Cambia todos los textos según tu evento
+   - Los emojis en el timeline son opcionales
+   - Puedes agregar o quitar secciones del timeline
+
+8. FIREBASE:
+   - Copia la configuración EXACTA de Firebase Console
+   - No compartas estos datos públicamente
+   - Considera usar variables de entorno en producción
+*/

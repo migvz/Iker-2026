@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Reglas para confirmaciones de asistencia
+    match /confirmations/{confirmationId} {
+      // Permitir que cualquiera pueda crear una confirmación
+      allow create: if request.resource.data.keys().hasAll(['name', 'email', 'attendance', 'timestamp'])
+                    && request.resource.data.name is string
+                    && request.resource.data.email is string
+                    && request.resource.data.attendance in ['si', 'no'];
+      
+      // Solo lectura para administradores (puedes agregar autenticación aquí)
+      allow read: if false; // Cambiar a true si quieres permitir lectura
+      
+      // No permitir actualización ni eliminación desde el cliente
+      allow update, delete: if false;
+    }
+    
+    // Opcional: Colección para gestión de invitados
+    match /guests/{guestId} {
+      allow read: if true; // Permitir lectura para verificar información del invitado
+      allow write: if false; // Solo escritura desde el backend
+    }
+  }
+}

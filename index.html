@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Invitación - Iker & Ari - Primera Comunión 2026</title>
+    <meta name="title" content="Invitación - Iker & Ari - Primera Comunión 2026">
+    <meta name="description" content="Gracias por celebrar con nosotros este día tan especial. Primera Comunión de Iker y Ari - 25 de Julio, 2026">
+    
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iker-ari-2026.web.app">
+    <meta property="og:title" content="Invitación - Iker & Ari - Primera Comunión 2026">
+    <meta property="og:description" content="Gracias por celebrar con nosotros este día tan especial. Primera Comunión de Iker y Ari - 25 de Julio, 2026">
+    <meta property="og:image" content="https://iker-ari-2026.web.app/images/miniatura.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Invitación Primera Comunión Iker y Ari">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Primera Comunión Iker & Ari">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://iker-ari-2026.web.app">
+    <meta property="twitter:title" content="Invitación - Iker & Ari - Primera Comunión 2026">
+    <meta property="twitter:description" content="Gracias por celebrar con nosotros este día tan especial. Primera Comunión de Iker y Ari - 25 de Julio, 2026">
+    <meta property="twitter:image" content="https://iker-ari-2026.web.app/images/miniatura.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/miniatura.png">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <!-- <div class="hero-decoration hero-decoration-left">
+                <img src="images/floral-branch.svg" alt="">
+            </div>
+            <div class="hero-decoration hero-decoration-right">
+                <img src="images/floral-branch.svg" alt="">
+            </div> -->
+            <p class="event-name">Iker & Ari</p>
+            <h1 class="event-name" id="eventName">Cargando...</h1>
+            <p class="event-date" id="eventDate">Cargando...</p>
+            <div class="scroll-indicator">
+                <span>↓</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Invitation Section -->
+    <section id="invitation" class="invitation">
+        <div class="container">
+         <h2>Están Invitados</h2> 
+            <div class="guest-info">
+                <p class="guest-name" id="guestName">Estimado</p>
+                <p class="invitation-text" id="invitationText">¡Los esperamos!</p>
+                <!-- <div class="passes-info">
+                    <span class="passes-number" id="passesNumber">1</span>
+                    <p>Invitación válida por <span id="passesText">1 PASE</span></p>
+                </div> -->
+                <a class="btn-primary" id="confirmBtn" href="https://wa.me/5215512345678?text=Hola,%20quiero%20más%20información" target="_blank">Confirmar Asistencia</a>
+                <button class="btn-secondary" id="addToCalendar">Agregar al Calendario</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Family Section -->
+    <section id="family" class="family">
+        <div class="container">
+            <h2>¡Celebra con nosotros este día tan maravilloso!</h2>
+            <div class="section-decoration">
+                <img src="images/cross.svg" alt="" class="floating-cross">
+            </div>
+            <div class="family-grid">
+                <div class="family-member">
+                    <h3 id="parentsTitle">Mis Padres</h3>
+                    <p id="parent1">Nombre Padre 1</p>
+                    <p id="parent2">Nombre Padre 2</p>
+                </div>
+                <div class="family-member">
+                    <h3 id="godparentsTitle">Mis Padrinos</h3>
+                    <p id="godparent1">Nombre Padrino 1</p>
+                    <p id="godparent2">Nombre Padrino 2</p>
+                    <p id="godparent3">Nombre Padrino 3</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline">
+        <div class="container">
+            <h2>Itinerario</h2>
+            <div class="timeline-grid" id="timelineGrid">
+                <!-- Timeline items will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotels Section -->
+    <section id="hotels" class="hotels">
+        <div class="container">
+            <h2>Sugerencias de Hospedaje</h2>
+            <p class="section-subtitle">Para una estadía más placentera, te compartimos estas sugerencias de hospedaje.</p>
+            <div class="hotels-grid" id="hotelsGrid">
+                <!-- Hotels will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Dress Code Section -->
+    <section id="dress-code" class="dress-code">
+        <div class="container">
+            <h2>Código de Vestimenta</h2>
+            <div class="section-eucalyptus">
+                <img src="images/eucalyptus.svg" alt="" class="eucalyptus-left">
+                <img src="images/eucalyptus.svg" alt="" class="eucalyptus-right">
+            </div>
+            <div class="dress-code-grid">
+                <div class="dress-code-item">
+                    <div class="icon">👔</div>
+                    <h3>Hombres</h3>
+                    <p id="dressCodeMen">Traje Formal</p>
+                </div>
+                <div class="dress-code-item">
+                    <div class="icon">👗</div>
+                    <h3>Mujeres</h3>
+                    <p id="dressCodeWomen">Vestido Formal</p>
+                </div>
+            </div>
+            <!-- <div class="color-palette" id="colorPalette">
+                Color palette will be loaded dynamically
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Gift Registry Section -->
+    <section id="gifts" class="gifts">
+        <div class="container">
+            <h2>Mesa de Regalos</h2>
+            <p class="gifts-message" id="giftsMessage">Su presencia es el mejor regalo que podemos recibir. Sin embargo, si desean hacernos un obsequio adicional, les agradecemos de antemano por su generosidad.</p>
+            <div class="gifts-grid" id="giftsGrid">
+                <!-- Gift registries will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Galería</h2>
+            <div class="gallery-slider" id="gallerySlider">
+                <!-- Gallery images will be loaded dynamically -->
+            </div>
+            <div class="gallery-controls">
+                <button id="prevBtn" class="gallery-btn">←</button>
+                <span id="galleryCounter">1 / 1</span>
+                <button id="nextBtn" class="gallery-btn">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-message" id="footerMessage">Con cariño</p>
+            <p class="footer-name" id="footerName">Iker & Ari</p>
+            <p class="footer-credits">2026</p>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Confirmar Asistencia</h3>
+            <form id="confirmForm">
+                <input type="text" id="confirmName" placeholder="Nombre completo" required>
+                <input type="email" id="confirmEmail" placeholder="Email" required>
+                <input type="tel" id="confirmPhone" placeholder="Teléfono">
+                <div class="attendance-options">
+                    <label>
+                        <input type="radio" name="attendance" value="si" required>
+                        <span>Sí asistiré</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="attendance" value="no">
+                        <span>No podré asistir</span>
+                    </label>
+                </div>
+                <input type="number" id="confirmGuests" placeholder="Número de acompañantes" min="0" max="10">
+                <textarea id="confirmMessage" placeholder="Mensaje opcional (alergias, requerimientos especiales, etc.)"></textarea>
+                <button type="submit" class="btn-primary">Enviar Confirmación</button>
+            </form>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 100" width="250" height="100">
+  <!-- Rama decorativa con flores azules y hojas verdes -->
+  <defs>
+    <radialGradient id="flowerBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#9DC3E6;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#8AB8E6;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#7BA5D6;stop-opacity:0.8" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Rama curva -->
+  <path d="M 10 50 Q 80 30 150 45 Q 200 55 240 40" 
+        stroke="#7A9B6E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  
+  <!-- Hojas a lo largo de la rama -->
+  <ellipse cx="40" cy="42" rx="8" ry="14" fill="#A8BCA1" transform="rotate(-30 40 42)" opacity="0.8"/>
+  <ellipse cx="70" cy="35" rx="9" ry="15" fill="#8FAF7E" transform="rotate(-20 70 35)" opacity="0.8"/>
+  <ellipse cx="100" cy="38" rx="8" ry="13" fill="#A8BCA1" transform="rotate(10 100 38)" opacity="0.8"/>
+  <ellipse cx="130" cy="44" rx="9" ry="14" fill="#8FAF7E" transform="rotate(25 130 44)" opacity="0.8"/>
+  <ellipse cx="170" cy="48" rx="8" ry="13" fill="#A8BCA1" transform="rotate(15 170 48)" opacity="0.8"/>
+  <ellipse cx="200" cy="50" rx="9" ry="15" fill="#8FAF7E" transform="rotate(-10 200 50)" opacity="0.8"/>
+  <ellipse cx="220" cy="45" rx="7" ry="12" fill="#A8BCA1" transform="rotate(-25 220 45)" opacity="0.8"/>
+  
+  <!-- Flores azules pequeñas (5 pétalos) -->
+  <!-- Flor 1 -->
+  <g transform="translate(55, 30)">
+    <circle cx="0" cy="-4" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="0" cy="0" r="2" fill="#E8F4F8"/>
+  </g>
+  
+  <!-- Flor 2 -->
+  <g transform="translate(115, 40)">
+    <circle cx="0" cy="-4" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="0" cy="0" r="2" fill="#E8F4F8"/>
+  </g>
+  
+  <!-- Flor 3 -->
+  <g transform="translate(155, 46)">
+    <circle cx="0" cy="-3.5" r="2.5" fill="url(#flowerBlue)"/>
+    <circle cx="2.5" cy="-1" r="2.5" fill="url(#flowerBlue)"/>
+    <circle cx="2" cy="2.5" r="2.5" fill="url(#flowerBlue)"/>
+    <circle cx="-2" cy="2.5" r="2.5" fill="url(#flowerBlue)"/>
+    <circle cx="-2.5" cy="-1" r="2.5" fill="url(#flowerBlue)"/>
+    <circle cx="0" cy="0" r="1.5" fill="#E8F4F8"/>
+  </g>
+  
+  <!-- Flor 4 -->
+  <g transform="translate(185, 52)">
+    <circle cx="0" cy="-4" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-2" cy="3" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="-3" cy="-1" r="3" fill="url(#flowerBlue)"/>
+    <circle cx="0" cy="0" r="2" fill="#E8F4F8"/>
+  </g>
+  
+  <!-- Capullos pequeños -->
+  <circle cx="85" cy="33" r="2.5" fill="#9DC3E6" opacity="0.7"/>
+  <circle cx="140" cy="43" r="2" fill="#8AB8E6" opacity="0.7"/>
+  <circle cx="210" cy="48" r="2.5" fill="#9DC3E6" opacity="0.7"/>
+</svg>
