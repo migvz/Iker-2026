@@ -12,7 +12,7 @@ export const config = {
     
     event: {
         // Información básica del evento
-        name: "Mi primera comunión",
+        name: "",
         date: "25 de Julio, 2026",
         calendarDate: "20260725T180000Z", // Formato ISO para calendario (YYYYMMDDTHHMMSSZ)
         heroImage: "images/main.png", // URL de la imagen de portada
@@ -25,7 +25,7 @@ export const config = {
         // Información familiar
         family: {
             parentsTitle: "Nuestros Papás",
-            parent1: "Iliana Paredes Torres",
+            parent1: "Iliana Paredes Aguirre",
             parent2: "Adrián Milla González",
             godparentsTitle: "Nuestros Padrinos",
             godparent1: "Eldher Guillén Salamanca",
@@ -115,7 +115,7 @@ export const config = {
         dressCode: {
             men: "Traje Formal",
             women: "Vestido Formal",
-            colors: ["#8AB8E6", "#9DC3E6", "#7BA5D6", "#A8BCA1", "#B8C5A8", "#E8F4F8"] // Paleta de colores azul y verde floral
+            colors: ["#2C4A6E", "#8B9DAF", "#B0B8BD", "#D3D8DD", "#AAAAAA", "#F8F9FA"] // Paleta navy y grises
         },
         
         // Mesas de regalos
