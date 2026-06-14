@@ -125,7 +125,8 @@ function generateMapLinks(lat, lng, name, placeId = null, venueId = null, placeI
     let mapsUrl;
     if (placeId) {
         // Usar Place ID para navegación directa en Google Maps
-        mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=place_id:${placeId}`;
+        //https://www.google.com/maps/dir/?api=1&destination=Nombre%20Del%20Lugar&destination_place_id=TU_PLACE_ID
+        mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(name)}&destination_place_id=${placeId}`;
     } else {
         // Usar coordenadas para navegación
         mapsUrl = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;

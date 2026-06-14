@@ -1324,8 +1324,8 @@ a.btn-primary {
     }
     
     .hero-content::before {
-        width: 500px;
-        height: 500px;
+        width: 400px;
+        height: 400px;
         margin-bottom: 20px;
     }
     
