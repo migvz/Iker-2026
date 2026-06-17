@@ -15,7 +15,7 @@ const eventConfig = config.event;
 // Initialize page with event data
 function initializePage() {
     // Hero section
-    document.getElementById('eventName').textContent = eventConfig.name;
+    document.getElementById('eventName').textContent = eventConfig.nameEvent;
     document.getElementById('eventDate').textContent = eventConfig.date;
     
     // Set hero background if provided
@@ -357,11 +357,11 @@ document.getElementById('addToCalendar').addEventListener('click', () => {
         return `${year}${month}${day}T${hour}${minute}${second}Z`;
     }
     
-    // Detectar si es móvil
-    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    // Detectar si es Android (sabemos que usa Google Calendar)
+    const isAndroid = /Android/i.test(navigator.userAgent);
     
-    if (isMobile) {
-        // Para móviles: crear enlace de Google Calendar
+    if (isAndroid) {
+        // Para Android: crear enlace de Google Calendar
         const startDateObj = parseCalendarDate(eventConfig.calendarDate);
         const endDateObj = new Date(startDateObj.getTime() + 3 * 60 * 60 * 1000); // 3 horas después
         
@@ -377,7 +377,7 @@ document.getElementById('addToCalendar').addEventListener('click', () => {
         
         window.open(googleCalUrl, '_blank');
     } else {
-        // Para escritorio: descargar archivo ICS
+        // Para iOS y escritorio: descargar archivo ICS
         const icsContent = `BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Invitación Digital//ES

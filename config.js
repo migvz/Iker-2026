@@ -12,7 +12,7 @@ export const config = {
     
     event: {
         // Información básica del evento
-        name: "",
+        name: "Primera Comunión Iker & Ari",
         date: "25 de Julio, 2026",
         calendarDate: "20260725T180000Z", // Formato ISO para calendario (YYYYMMDDTHHMMSSZ)
         heroImage: "images/main.png", // URL de la imagen de portada
