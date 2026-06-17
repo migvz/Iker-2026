@@ -334,15 +334,39 @@ document.getElementById('addToCalendar').addEventListener('click', () => {
         description: `Primera Comunión de Iker y Ari`
     };
     
+    // Función helper para parsear fecha en formato YYYYMMDDTHHMMSSZ
+    function parseCalendarDate(dateStr) {
+        // Formato: 20260725T180000Z
+        const year = dateStr.substring(0, 4);
+        const month = dateStr.substring(4, 6);
+        const day = dateStr.substring(6, 8);
+        const hour = dateStr.substring(9, 11);
+        const minute = dateStr.substring(11, 13);
+        const second = dateStr.substring(13, 15);
+        return new Date(Date.UTC(year, month - 1, day, hour, minute, second));
+    }
+    
+    // Función para formatear fecha al formato de Google Calendar
+    function formatForGoogleCalendar(date) {
+        const year = date.getUTCFullYear();
+        const month = String(date.getUTCMonth() + 1).padStart(2, '0');
+        const day = String(date.getUTCDate()).padStart(2, '0');
+        const hour = String(date.getUTCHours()).padStart(2, '0');
+        const minute = String(date.getUTCMinutes()).padStart(2, '0');
+        const second = String(date.getUTCSeconds()).padStart(2, '0');
+        return `${year}${month}${day}T${hour}${minute}${second}Z`;
+    }
+    
     // Detectar si es móvil
     const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
     
     if (isMobile) {
         // Para móviles: crear enlace de Google Calendar
-        const startDate = eventConfig.calendarDate;
-        // Asumiendo evento de 3 horas
-        const endDate = new Date(new Date(startDate.replace('Z', '')).getTime() + 3 * 60 * 60 * 1000)
-            .toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+        const startDateObj = parseCalendarDate(eventConfig.calendarDate);
+        const endDateObj = new Date(startDateObj.getTime() + 3 * 60 * 60 * 1000); // 3 horas después
+        
+        const startDate = formatForGoogleCalendar(startDateObj);
+        const endDate = formatForGoogleCalendar(endDateObj);
         
         const googleCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE` +
             `&text=${encodeURIComponent(event.title)}` +
