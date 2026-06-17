@@ -28,9 +28,9 @@ export const config = {
             parent1: "Iliana Paredes Aguirre",
             parent2: "Adrián Milla González",
             godparentsTitle: "Nuestros Padrinos",
-            godparent3: "Eldher Guillén Salamanca",
-            godparent2: "David García Azotla",
-            godparent1: "Ariana Paredes Torres"
+            godparent1: "Ariana Paredes Torres",
+            godparent2: "Eldher Guillén Salamanca",
+            godparent3: "David García Azotla",
         },
         
         // Itinerario del evento
@@ -121,8 +121,8 @@ export const config = {
         
         // Código de vestimenta
         dressCode: {
-            men: "Traje Formal",
-            women: "Vestido Formal",
+            men: "",
+            women: "",
             colors: ["#2C4A6E", "#8B9DAF", "#B0B8BD", "#D3D8DD", "#AAAAAA", "#F8F9FA"] // Paleta navy y grises
         },
         
@@ -157,6 +157,7 @@ export const config = {
         footer: {
             message: "Gracias por celebrar con nosotros.",
             name: "Familia Milla Paredes"
+
         }
     }
 };
